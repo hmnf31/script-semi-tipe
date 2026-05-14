@@ -126,7 +126,7 @@ Ganti `value` dengan kode wilayah yang sesuai.
 
 Ubah URL di bagian:
 ```python
-driver.get('https://linkumkm.id/umkmscore/mantri/muhammad-fauzi-401466')
+driver.get('https://linkumkm.id/umkmscore/mantri/{username-anda}')
 ```
 
 Sesuaikan dengan tautan skoring milik Anda.
